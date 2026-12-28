@@ -8,3 +8,18 @@ footer a[href^="mailto"]{word-break:break-word}
 .form-note a,#result p a{color:var(--blue)}
 #result a.button.light{color:var(--navy)}
 .icon{display:inline-block;height:1em;width:auto;vertical-align:baseline}
+.audit-lead{max-width:760px}
+.audit-lead .intro{max-width:640px;color:var(--navy)}
+.audit-lead>p:last-child{color:var(--muted);max-width:720px}
+.audit-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px 8%;margin-top:42px}
+.audit-grid article{border-top:1px solid var(--line);padding-top:22px}
+.audit-grid h3{margin:0 0 12px}
+.audit-grid p,.audit-grid li{font-size:14px;color:var(--muted)}
+.audit-grid p{margin:0 0 12px}
+.audit-grid ul{padding-left:16px;margin:8px 0 14px}
+.audit-grid li{margin:8px 0}
+.audit-grid p:last-child,.audit-grid ul:last-child{margin-bottom:0}
+.audit-grid a{text-underline-offset:3px}
+main.section ul{padding-left:18px}
+main.section li{margin:10px 0}
+@media(max-width:900px){.audit-grid{grid-template-columns:1fr;gap:8px}}
