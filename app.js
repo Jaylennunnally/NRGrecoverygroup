@@ -40,7 +40,7 @@ function buildSummary(d, items, preparedAt) {
 
 function buildMailto(d, preparedAt) {
   const subject = `Pickup request - ${d.get('company')} - need by ${d.get('deadline') || 'flexible'}`;
-  const make = items => `mailto:nrgrecovery@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(buildSummary(d, items, preparedAt) + '\n\nPhotos: (attach if available)')}`;
+  const make = items => `mailto:nrgrecovery.va@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(buildSummary(d, items, preparedAt) + '\n\nPhotos: (attach if available)')}`;
   let items = String(d.get('items'));
   let url = make(items);
   if (url.length > MAX_MAILTO) {
@@ -111,7 +111,7 @@ function applyLoggingCopy() {
   if (availability) {
     availability.replaceChildren(
       document.createTextNode('Online booking is not open yet. Creating a summary submits these details to NRG for review. It does not confirm a pickup. You can also email the summary to '),
-      Object.assign(document.createElement('a'), { href: 'mailto:nrgrecovery@gmail.com', textContent: 'nrgrecovery@gmail.com' }),
+      Object.assign(document.createElement('a'), { href: 'mailto:nrgrecovery.va@gmail.com', textContent: 'nrgrecovery.va@gmail.com' }),
       document.createTextNode(' from your own email app.')
     );
   }
